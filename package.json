@@ -1,0 +1,17 @@
+{
+  "name": "opencode-workspace-setter",
+  "version": "0.1.0",
+  "description": "Plugin para definir o workspace (Location) da sessao atual do OpenCode: comando /set-workspace [diretorio] move a sessao via ctx.session.move para o diretorio configurado (opcao directory/workspace, padrao ~/002/opencode_WORKSPACE).",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./rpc": "./rpc.js",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": ["index.js", "rpc.js", "dist/gui-experimental.cjs"],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "license": "MIT"
+}
