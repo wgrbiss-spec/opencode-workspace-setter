@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 2026-12-23 (publicação no GitHub)
+
+- **Decisão/alteração:** repositório público criado no GitHub como `wgrbiss-spec/opencode-workspace-setter` e branch `main` enviada (`push` com credencial apenas na requisição, sem token gravado no remote). Conteúdo remoto conferido via API (arquivos da raiz, incluindo `dist/`). Cópia local de backup em zip gerada antes da publicação, na raiz do workspace. Esta entrada registra a publicação; nenhum código alterado.
+- **Motivo:** pedido do usuário, após o preparo (anonimização, LICENSE, commit inicial) e a geração do zip de backup.
+- **Arquivos afetados:** `opencode-workspace-setter-v0.1.0/CHANGELOG.md` (esta entrada); repositório remoto `wgrbiss-spec/opencode-workspace-setter` (branch `main`).
+- **Limitações:** credencial usada na publicação foi exposta na conversa e deve ser revogada/rotacionada pelo usuário; pushes futuros exigem nova autenticação (`gh`, token novo ou SSH).
+
 ## 2026-12-23 (preparo para publicação no GitHub: caminhos anonimizados, LICENSE, commit inicial)
 
 - **Decisão/alteração:** preparo da pasta para publicação, no mesmo padrão do `opencode-go-guard`: (1) caminhos absolutos com o nome do usuário removidos — `README.md` passou a usar `~/002/opencode_WORKSPACE/opencode-workspace-setter-v0.1.0` e a menção histórica neste CHANGELOG passou a `~/002/opencode_WORKSPACE`; (2) criado `LICENSE` (texto MIT correspondente ao `package.json`); (3) commit inicial na branch `main` (a pasta já estava com `git init` e arquivos no stage; identidade do commit via `-c` pontual com a conta GitHub do usuário, sem `user.name`/`user.email` locais). Posição da pill no composer mantida (linha das pills acima do composer, recomendada na análise de UX registrada na conversa).
